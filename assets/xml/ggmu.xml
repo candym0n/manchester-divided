@@ -1,0 +1,2173 @@
+<game>
+    <!-- Speaker Overlays Configuration -->
+    <speakers>
+        <speaker id="matheus" object_id="matheus" image="images/objects/matheus.png" exclude_room="infirmary" x="950" y="55" height="240" />
+        <speaker id="janitor" object_id="janitor" image="images/objects/janitor_buff.png" exclude_room="cafeteria" x="950" y="55" height="240" />
+        <speaker id="supper buffed" object_id="janitor" image="images/objects/janitor_buff.png" exclude_room="cafeteria" x="950" y="95" height="120" />
+    </speakers>
+
+    <!-- Verbs used across rooms -->
+    <dictionary>
+        <!-- TAKE / ACQUIRE -->
+        <verb id="take">
+            <alias>take</alias>
+            <alias>grab</alias>
+            <alias>get</alias>
+            <alias>collect</alias>
+            <alias>pick up</alias>
+            <alias>pickup</alias>
+            <alias>obtain</alias>
+            <alias>snatch</alias>
+            <alias>pocket</alias>
+            <alias>steal</alias>
+            <alias>loot</alias>
+            <alias>acquire</alias>
+        </verb>
+
+        <!-- DEBUG -->
+        <verb id="debug">
+            <alias>debug</alias>
+        </verb>
+
+        <!-- EXAMINE / LOOK -->
+        <verb id="examine">
+            <alias>examine</alias>
+            <alias>look</alias>
+            <alias>look at</alias>
+            <alias>inspect</alias>
+            <alias>read</alias>
+            <alias>observe</alias>
+            <alias>check</alias>
+            <alias>search</alias>
+            <alias>peer</alias>
+            <alias>scan</alias>
+            <alias>scrutinize</alias>
+            <alias>visit</alias>
+            <alias>view</alias>
+        </verb>
+
+        <!-- TALK / INTERACT WITH NPC -->
+        <verb id="talk">
+            <alias>talk</alias>
+            <alias>talk to</alias>
+            <alias>speak</alias>
+            <alias>speak to</alias>
+            <alias>chat</alias>
+            <alias>ask</alias>
+            <alias>question</alias>
+            <alias>interrogate</alias>
+            <alias>converse</alias>
+            <alias>greet</alias>
+            <alias>hail</alias>
+        </verb>
+
+        <!-- OPEN (Physical manipulation) -->
+        <verb id="open">
+            <alias>open</alias>
+            <alias>unseal</alias>
+            <alias>crack</alias>
+            <alias>pry open</alias>
+            <alias>pop</alias>
+            <alias>unlock</alias>
+            <alias>unbolt</alias>
+            <alias>key</alias>
+            <alias>enter code</alias>
+            <alias>enter passcode</alias>
+            <alias>enter password</alias>
+            <alias>enter security code</alias>
+            <alias>enter secret code</alias>
+            <alias>type code</alias>
+            <alias>type passcode</alias>
+            <alias>input code</alias>
+            <alias>input passcode</alias>
+            <alias>decrypt</alias>
+            <alias>bypass</alias>
+        </verb>
+
+        <!-- ENABLE / ACTIVATE -->
+        <verb id="enable">
+            <alias>enable</alias>
+            <alias>turn on</alias>
+            <alias>turnon</alias>
+            <alias>activate</alias>
+            <alias>start</alias>
+            <alias>power on</alias>
+            <alias>powerup</alias>
+            <alias>boot</alias>
+            <alias>trigger</alias>
+            <alias>flip</alias>
+        </verb>
+
+        <!-- DISABLE / DEACTIVATE -->
+        <verb id="disable">
+            <alias>disable</alias>
+            <alias>turn off</alias>
+            <alias>turnoff</alias>
+            <alias>deactivate</alias>
+            <alias>stop</alias>
+            <alias>power off</alias>
+            <alias>shutdown</alias>
+            <alias>kill</alias>
+        </verb>
+
+        <!-- DISPLAY OR PULL OUT SOMETHING -->
+        <verb id="display">
+            <alias>take out</alias>
+            <alias>pull out</alias>
+            <alias>display</alias>
+            <alias>show</alias>
+            <alias>read</alias>
+        </verb>
+
+        <!-- HIDE OR PUT SOMETHING AWAY -->
+        <verb id="hide">
+            <alias>put away</alias>
+            <alias>hide</alias>
+        </verb>
+
+        <!-- LEAVE / EXIT -->
+        <verb id="exit">
+            <alias>leave</alias>
+            <alias>walk</alias>
+            <alias>exit</alias>
+            <alias>go to</alias>
+            <alias>goto</alias>
+            <alias>enter</alias>
+            <alias>head to</alias>
+            <alias>move to</alias>
+            <alias>walk to</alias>
+        </verb>
+
+        <!-- USE / ACT ON -->
+        <verb id="use">
+            <alias>use</alias>
+            <alias>insert</alias>
+            <alias>place</alias>
+            <alias>put</alias>
+            <alias>try</alias>
+            <alias>feed</alias>
+            <alias>give</alias>
+            <alias>give to</alias>
+            <alias>hand</alias>
+            <alias>hand to</alias>
+            <alias>hand over</alias>
+            <alias>hand over to</alias>
+            <alias>swipe</alias>
+            <alias>swipe card</alias>
+            <alias>swipe lunch card</alias>
+            <alias>swipe card on</alias>
+            <alias>swipe lunch card on</alias>
+            <alias>use lunch card</alias>
+            <alias>use lunch_card</alias>
+        </verb>
+
+        <!-- PRESS / PUSH -->
+        <verb id="press">
+            <alias>press</alias>
+            <alias>push</alias>
+            <alias>click</alias>
+            <alias>hit</alias>
+        </verb>
+
+        <!-- SELECT / CHOOSE -->
+        <verb id="select">
+            <alias>select</alias>
+            <alias>choose</alias>
+            <alias>swap</alias>
+        </verb>
+
+        <!-- MOVE / PUSH ASIDE -->
+        <verb id="move">
+            <alias>move</alias>
+            <alias>move aside</alias>
+            <alias>slide</alias>
+            <alias>shift</alias>
+            <alias>shove</alias>
+            <alias>displace</alias>
+        </verb>
+
+        <!-- TURN / ROTATE DIAL -->
+        <verb id="turn">
+            <alias>turn</alias>
+            <alias>rotate</alias>
+            <alias>dial</alias>
+            <alias>set</alias>
+            <alias>spin</alias>
+            <alias>twist</alias>
+        </verb>
+
+        <!-- RECRUIT / JOIN -->
+        <verb id="recruit">
+            <alias>recruit</alias>
+            <alias>join</alias>
+            <alias>rescue</alias>
+            <alias>save</alias>
+            <alias>help</alias>
+        </verb>
+    </dictionary>
+
+    <!-- Objects that multiple rooms reference; i.e. collectibles, characters -->
+    <objects>
+        <object id="lunch_card" aliases="card,lunch card,lunchcard,keycard,swipe card,id card,id">
+            <image src="images/objects/lunch_card.png" />
+            <actions>
+                <action verb="use">
+                    <case condition="current_room.id == 'cafeteria'">
+                        get_obj('vending_machine').state = 'active'
+                        set_room_state(current_room, 'vending_view')
+                        get_obj('janitor').hide()
+                        card_item = next((x for x in inventory if x.id == 'lunch_card'), None)
+                        if card_item:
+                            inventory.remove(card_item)
+                        say("You swipe your lunch card. The machine swallows the card, lights up, and activates. The digital display reads: 'Dispensing Blue Raspberry Prime. Try 'press button' to dispense.'")
+                    </case>
+                    <case condition="default">
+                        say("You can't use the lunch card here.")
+                    </case>
+                </action>
+                <action verb="invalid">
+                    <case condition="default">
+                        say("It's a lunch card. Try using it on the vending machine in the cafeteria.", audio="voiceovers/cafeteria/tis_a_lunch_card.mp3")
+                    </case>
+                </action>
+            </actions>
+        </object>
+        <object id="matheus" aliases="matheus,friend,matheus nunes">
+            <image src="images/objects/matheus.png" />
+        </object>
+        <object id="morse_guide" aliases="morse,guide,morse guide,cheat sheet,reference sheet,sheet,paper">
+            <image src="images/objects/morse/guide.jpg" />
+        </object>
+        <object id="yellow_prime" aliases="yellow prime, yellow drink, lemon prime, yellow, yellow bottle">
+            <image src="images/objects/prime/yellow_prime.png" />
+        </object>
+        <object id="blue_prime" aliases="blue prime, raspberry prime, blue drink, blue, raspberry blue, prime, blue bottle, bottle">
+            <image src="images/objects/prime/blue_prime.png" />
+        </object>
+        <object id="red_prime" aliases="red prime, red drink, strawberry prime, red, red bottle">
+            <image src="images/objects/prime/red_prime.png" />
+        </object>
+        <object id="pink_prime" aliases="pink prime, pink drink, watermelon prime, pink, pink bottle">
+            <image src="images/objects/prime/pink_prime.png" />
+        </object>
+        <object id="black_prime" aliases="black prime, black drink, chocolate prime, black, black bottle">
+            <image src="images/objects/prime/black_prime.png" />
+        </object>
+        <object id="flashlight" aliases="flash, torch, flashlight">
+            <image src="images/rooms/storage room/flashlight.png" />
+        </object>
+        <object id="trophy_key" aliases="trophy key, key, gold key, golden key">
+            <image src="images/objects/key.png" />
+        </object>
+        <object id="golden_trophy" aliases="trophy, golden trophy, gold trophy, cup">
+            <image src="images/rooms/trophy/trophy.png" />
+        </object>
+    </objects>
+    <rooms>
+        <room id="hotelroom" aliases="hotel room, hotelroom, start, starting room, bedroom" map_x="220" map_y="40">
+            <objects>
+                <object id="morse_guide" aliases="morse, sheet, paper, note" visible="true" x="520" y="210" width="40">
+                    <image src="images/objects/morse/sheet.png" />
+                    <actions>
+                        <action verb="examine">
+                            <case condition="in_inventory('morse_guide')">
+                                say("It's a standard Morse Code cheat sheet, detailing dots and dashes for the 10 digits.",audio="voiceovers/hotelroom/its_a_standard_morse.mp3")
+                            </case>
+                            <case condition="default">
+                                say("You notice a printed piece of paper resting on the table. It looks like a Morse Code reference sheet. Why would that be sitting there? (Try collect sheet of paper)",audio="voiceovers/hotelroom/notice_printed_piece_of_paper.mp3")
+                            </case>
+                        </action>
+                        <action verb="take">
+                            <case condition="in_inventory('morse_guide')">
+                                say("You already have the Morse Code sheet in your inventory.")
+                            </case>
+                            <case condition="default">
+                                add_to_inventory(this)
+                                play_sfx("sfx/hotel/paper_rustle.mp3")
+                                this.hide()
+                                say("You pick up the Morse Code sheet and slide it safely into your pocket. This might come in handy later!",audio="voiceovers/hotelroom/pick_up_morse_code.mp3")
+                                set_room_state(current_room, "ready_to_leave")
+                            </case>
+                        </action>
+                        <action verb="display">
+                            <case condition="in_inventory('morse_guide')">
+                                say("That's not useful now.")
+                            </case>
+                            <case condition="default">
+                                say("Try 'take morse' first.")
+                            </case>
+                        </action>
+                        <action verb="hide">
+                            <case condition="default">
+                                say("That's not useful now.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="in_inventory('morse_guide')">
+                                say("You already have the Morse Code Sheet! Now you need to get to the elevator. Try 'exit elevator'.")
+                            </case>
+                            <case condition="default">
+                                say("The sheet of paper remains on the table. Try 'examine sheet' or 'collect sheet'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+            <states>
+                <state id="not_ready" default="true">
+                    <image src="images/rooms/hotelroom/hotelroom.png" />
+                    <description voiceover="voiceovers/hotelroom/wake_up.mp3" text="You wake up in a luxurious hotel room, slightly disoriented and very fatigued. The world is spinning, but you catch a glimpse of your teammates already entering the field. You panic. Late is something Manchester United's star player should never be! (try 'exit room' or 'help')" />
+                </state>
+                <state id="ready_to_leave">
+                    <image src="images/rooms/hotelroom/hotelroom.png" />
+                    <description text="You notice an elevator near your room. You'll need to take it to get down to the lockers." />
+                </state>
+            </states>
+            <exits>
+                <exit target="elevator">
+                    <case condition="in_inventory('morse_guide')">
+                        say("You step out of your room and enter the elevator.", audio="voiceovers/hotelroom/step_into_elevator.mp3")
+                        switch_to_room("elevator")
+                    </case>
+                    <case condition="default">
+                        say("Wait! Before you leave your room, you feel like you're forgetting something important. You notice a small sheet of paper on your table. (Try examine sheet of paper)", audio="voiceovers/hotelroom/wait_you_forgot_morse.mp3")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+        <room id="elevator" aliases="elevator, lift, elevator room" map_x="215" map_y="90">
+            <objects>
+                <!-- Elevator Button (invisible interactive, not a rendered sprite) -->
+                <object id="elevator_button" aliases="button,panel,button panel,controls,elevator panel" visible="false">
+                    <actions>
+                        <action verb="press">
+                            <case condition="current_room.state == 'riddle_not_opened'">
+                                set_room_state(current_room, "riddle_opened_not_answered")
+                                play_sfx("sfx/elevator/button_press.mp3")
+                                say("You press the button. A screen lights up with a riddle:")
+                                say("'Your eyes are heavy, your muscles drain,")
+                                say("You need a spark to wake your brain.")
+                                say("Look for the color of the penalty card")
+                                say("That gives a warning, but doesn't send you hard.")
+                                say("Grab the flavor that matches the warning's glow,")
+                                say("Press it into the holder, and we will go below.")
+                                say("Five Prime bottles sit on the shelf to your left. Try 'select [color] prime' to place one in the slot, then 'press button' to confirm.")
+                            </case>
+                            <case condition="current_room.state == 'riddle_opened_not_answered'">
+                                play_sfx("sfx/elevator/button_press.mp3")
+                                
+                                selected = None
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        selected = drink_id
+                                        break
+                                if selected == 'yellow_prime':
+                                    set_room_state(current_room, "riddle_answered_correctly", False)
+                                    for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                        get_obj(drink_id).hide()
+                                    say("The screen flashes green: 'CORRECT FLAVOR!' The elevator hums to life and descends smoothly.", audio="voiceovers/elevator/elevator_correct_flavor.mp3")
+                                    say("The doors slide open to reveal the hallway. Try 'exit to hallway' to continue.")
+                                elif selected:
+                                    say("The screen flashes red: 'INCORRECT FLAVOR!' The bottle is ejected from the slot.", audio="voiceovers/elevator/elevator_incorrect_flavor.mp3")
+                                    p = get_obj(selected)
+                                    p.state = 'on_shelf'
+                                    p.show()
+                                    positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                    p.x = positions.get(selected, 30)
+                                    p.y = 175
+                                else:
+                                    say("No bottle in the slot! Try 'select [color] prime' to place one in, then 'press button' again.")
+                            </case>
+                            <case condition="default">
+                                say("The elevator has already descended. Try 'leave hallway' to exit.")
+                            </case>
+                        </action>
+                        <action verb="use">
+                            <case condition="current_room.state == 'riddle_not_opened'">
+                                set_room_state(current_room, "riddle_opened_not_answered")
+                                play_sfx("sfx/elevator/button_press.mp3")
+                                say("You press the button. A screen lights up with a riddle:")
+                                say("'Your eyes are heavy, your muscles drain,")
+                                say("You need a spark to wake your brain.")
+                                say("Look for the color of the penalty card")
+                                say("That gives a warning, but doesn't send you hard.")
+                                say("Grab the flavor that matches the warning's glow,")
+                                say("Press it into the holder, and we will go below.")
+                                say("Five Prime bottles sit on the shelf to your left. Try 'select [color] prime' to place one in the slot, then 'press button' to confirm.")
+                            </case>
+                            <case condition="current_room.state == 'riddle_opened_not_answered'">
+                                play_sfx("sfx/elevator/button_press.mp3")
+                                
+                                selected = None
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        selected = drink_id
+                                        break
+                                if selected == 'yellow_prime':
+                                    set_room_state(current_room, "riddle_answered_correctly", False)
+                                    for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                        get_obj(drink_id).hide()
+                                    say("The screen says: 'CORRECT FLAVOR!' The elevator hums to life and descends smoothly.", audio="voiceovers/elevator/elevator_correct_flavor.mp3")
+                                    say("The doors slide open to reveal the hallway. Try 'leave hallway' to continue.")
+                                elif selected:
+                                    say("The screen says: 'INCORRECT FLAVOR!' The bottle is ejected from the slot.", audio="voiceovers/elevator/elevator_incorrect_flavor.mp3")
+                                    p = get_obj(selected)
+                                    p.state = 'on_shelf'
+                                    p.show()
+                                    positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                    p.x = positions.get(selected, 30)
+                                    p.y = 175
+                                else:
+                                    say("No bottle in the slot! Try 'select [color] prime' to place one in, then 'press button' again.")
+                            </case>
+                            <case condition="default">
+                                say("The elevator has already descended. Try 'leave hallway' to exit.")
+                            </case>
+                        </action>
+                        <action verb="examine">
+                            <case condition="current_room.state == 'riddle_not_opened'">
+                                say("A large button panel is mounted on the elevator wall. It probably controls the elevator.")
+                                say("Try 'press button' to use it.")
+                            </case>
+                            <case condition="current_room.state == 'riddle_opened_not_answered'">
+                                say("The button turns to green, and a riddle appears on the board.")
+                            </case>
+                            <case condition="default">
+                                say("The elevator panel shows a green checkmark. The doors are open.")
+                                say("Try 'leave hallway' to exit the elevator.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="current_room.state == 'riddle_not_opened'">
+                                say("There's a button panel on the wall. Try 'press button' to activate the elevator.")
+                            </case>
+                            <case condition="current_room.state == 'riddle_opened_not_answered'">
+                                say("The riddle is active. Try 'select [color] prime' to place a bottle in the slot, then 'press button' to confirm.")
+                            </case>
+                            <case condition="default">
+                                say("The elevator has descended. Try 'leave hallway' to exit.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Prime Bottles: positioned left-middle for 1248x291 canvas -->
+                <object id="yellow_prime" visible="true" x="205" y="175" width="35">
+                    <states>
+                        <state id="on_shelf" default="true" />
+                        <state id="in_slot" />
+                    </states>
+                    <actions>
+                        <action verb="select">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Yellow Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                play_sfx("sfx/elevator/select_bottle.mp3")
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Yellow Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="take">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Yellow Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Yellow Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="examine">
+                            <case condition="default">
+                                say("A bright yellow bottle of Lemon Lime Prime. It shines like the sun.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="current_room.state == 'riddle_opened_not_answered'">
+                                say("Try 'select [color] prime' to place it in the slot, or 'examine yellow prime' to inspect it.")
+                            </case>
+                            <case condition="default">
+                                say("It's a bottle of Yellow Prime sitting on the shelf. Try 'press button' to activate the riddle first.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <object id="blue_prime" visible="true" x="255" y="175" width="35">
+                    <states>
+                        <state id="on_shelf" default="true" />
+                        <state id="in_slot" />
+                    </states>
+                    <actions>
+                        <action verb="select">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Blue Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                play_sfx("sfx/elevator/select_bottle.mp3")
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Blue Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="take">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Blue Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Blue Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="examine">
+                            <case condition="default">
+                                say("A blue bottle of Blue Raspberry Prime. Cool and refreshing.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="current_room.state == 'riddle_opened_not_answered'">
+                                say("Try 'select blue prime' to place it in the slot, or 'examine blue prime' to inspect it.")
+                            </case>
+                            <case condition="default">
+                                say("It's a bottle of Blue Prime sitting on the shelf. Try 'press button' to activate the riddle first.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <object id="red_prime" visible="true" x="305" y="175" width="35">
+                    <states>
+                        <state id="on_shelf" default="true" />
+                        <state id="in_slot" />
+                    </states>
+                    <actions>
+                        <action verb="select">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Red Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                play_sfx("sfx/elevator/select_bottle.mp3")
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Red Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="take">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Red Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Red Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="examine">
+                            <case condition="default">
+                                say("A red bottle of Strawberry Prime. Bold and fruity.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="current_room.state == 'riddle_opened_not_answered'">
+                                say("Try 'select red prime' to place it in the slot, or 'examine red prime' to inspect it.")
+                            </case>
+                            <case condition="default">
+                                say("It's a bottle of Red Prime sitting on the shelf. Try 'press button' to activate the riddle first.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <object id="pink_prime" visible="true" x="355" y="175" width="35">
+                    <states>
+                        <state id="on_shelf" default="true" />
+                        <state id="in_slot" />
+                    </states>
+                    <actions>
+                        <action verb="select">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Pink Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                play_sfx("sfx/elevator/select_bottle.mp3")
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Pink Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="take">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Pink Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Pink Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="examine">
+                            <case condition="default">
+                                say("A pink bottle of Watermelon Prime. Sweet and summery.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="current_room.state == 'riddle_opened_not_answered'">
+                                say("Try 'select pink prime' to place it in the slot, or 'examine pink prime' to inspect it.")
+                            </case>
+                            <case condition="default">
+                                say("It's a bottle of Pink Prime sitting on the shelf. Try 'press button' to activate the riddle first.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <object id="black_prime" visible="true" x="405" y="175" width="35">
+                    <states>
+                        <state id="on_shelf" default="true" />
+                        <state id="in_slot" />
+                    </states>
+                    <actions>
+                        <action verb="select">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Black Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                play_sfx("sfx/elevator/select_bottle.mp3")
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Black Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="take">
+                            <case condition="current_room.state != 'riddle_opened_not_answered'">
+                                say("The riddle isn't active yet. Try 'press button' first.")
+                            </case>
+                            <case condition="this.state == 'in_slot'">
+                                say("The Black Prime is already in the slot. Try 'press button' to confirm your choice.")
+                            </case>
+                            <case condition="default">
+                                positions = {'yellow_prime': 205, 'blue_prime': 255, 'red_prime': 305, 'pink_prime': 355, 'black_prime': 405}
+                                for drink_id in ['yellow_prime', 'blue_prime', 'red_prime', 'pink_prime', 'black_prime']:
+                                    p = get_obj(drink_id)
+                                    if p and p.state == 'in_slot':
+                                        p.state = 'on_shelf'
+                                        p.x = positions[drink_id]
+                                        p.y = 175
+                                        p.show()
+                                this.state = 'in_slot'
+                                this.x = 1045
+                                this.y = 90
+                                say("You place the Black Prime into the slot on the right.")
+                                say("Now try 'press button' to confirm your selection.")
+                            </case>
+                        </action>
+                        <action verb="examine">
+                            <case condition="default">
+                                say("A black bottle of Chocolate Prime. Dark and mysterious.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="current_room.state == 'riddle_opened_not_answered'">
+                                say("Try 'select black prime' to place it in the slot, or 'examine black prime' to inspect it.")
+                            </case>
+                            <case condition="default">
+                                say("It's a bottle of Black Prime sitting on the shelf. Try 'press button' to activate the riddle first.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+
+            <states>
+                <state id="riddle_not_opened" default="true">
+                    <image src="images/rooms/elevator/elevator.png" />
+                    <description text="A button panel sits on the wall, and five colorful Prime drink bottles are lined up on a metal shelf to your left. Try 'press button' to use the elevator." />
+                </state>
+                <state id="riddle_opened_not_answered">
+                    <image src="images/rooms/elevator/elevator_riddle.png" />
+                    <description text="The elevator screen displays a riddle. Try 'select [color] prime' to place a bottle in the slot, then 'press button' to confirm." />
+                </state>
+                <state id="riddle_answered_correctly">
+                    <image src="images/rooms/elevator/elevator.png" />
+                    <description text="The elevator has descended. The doors are open, leading to the hallway." />
+                </state>
+            </states>
+
+            <exits>
+                <exit target="hallway">
+                    <case condition="current_room.state == 'riddle_answered_correctly'">
+                        say("You step out of the elevator into the hallway.", audio="voiceovers/elevator/elevator_to_hallway.mp3")
+                        switch_to_room("hallway")
+                        play_sfx("sfx/elevator/elevator_ding_open.mp3")
+                    </case>
+                    <case condition="default">
+                        say("The elevator doors are sealed shut. You need to solve the riddle first! Try 'press button'.")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+        <room id="lockerroom" aliases="locker room, lockerroom, lockers, locker" map_y="165" map_x="345">
+            <!-- Metadata about objects that are specific to this room -->
+            <objects>
+                <object id="matheus">
+                    <actions>
+                        <action verb="talk">
+                            <case condition="current_room.state == 'no_light'">
+                                say("It's so dark, I can't see anything! Is there a lightswitch somewhere?", speaker="matheus", audio="voiceovers/infirmary/matheus_dark.mp3")
+                            </case>
+                            <case condition="current_room.state == 'view_locker_room'">
+                                say("That's weird, the ground feels wet! I wonder what it could be...", speaker="matheus", audio="voiceovers/lockerroom/matheus_ground_feels_wet.mp3")
+                            </case>
+                            <case condition="current_room.state == 'view_floor'">
+                                say("Hey, this paint kinda looks like Morse Code! Do you happen to know Morse Code by any chance?", speaker="matheus", audio="voiceovers/lockerroom/Matheus_morse_code.mp3")
+                                say("Try 'show morse' to check your cheat sheet.")
+                            </case>
+                            <case condition="current_room.state == 'view_locker_closed' and get_obj('locker').state == 'closed'">
+                                say("We need the 4-digit code to open this locker. I wonder what is could be?", speaker="matheus", audio="voiceovers/lockerroom/matheus_4_digit_code.mp3")
+                            </case>
+                            <case condition="get_obj('locker').state == 'opened' and not in_inventory('lunch_card')">
+                                say("Look! There's a lunch card inside the locker!", speaker="matheus", audio="voiceovers/lockerroom/matheus_look_lunch_card.mp3")
+                            </case>
+                            <case condition="in_inventory('lunch_card')">
+                                say("We got the lunch card! Let's head back out to the hallway now!", speaker="matheus", audio="voiceovers/lockerroom/matheus_got_lunch_card.mp3")
+                            </case>
+                            <case condition="default">
+                                say("Let's look around the room.", speaker="matheus")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Sorry, what?", speaker="matheus")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+                <object id="morse_guide" x="100" y="50" width="200" visible="false">
+                    <actions>
+                        <action verb="display">
+                            <case condition="in_inventory('morse_guide')">
+                                say("You pull out the morse code sheet that you took from your hotel room.")
+                                this.show()
+                            </case>
+                            <case condition="default">
+                                say("You have no morse code sheet in your inventory. Did you forget to take it from your hotel room?")
+                            </case>
+                        </action>
+                        <action verb="hide">
+                            <case condition="default">
+                                say("You put away the morse code sheet.")
+                                this.hide()
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Try using 'show morse code guide'")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+                <object id="locker" aliases="locker, my locker, cupboard, metal locker" visible="false">
+                    <states>
+                        <state id="closed" default="true"></state>
+                        <state id="opened"></state>
+                    </states>
+                    <actions>
+                        <action verb="examine">
+                            <case condition="current_room.state == 'no_light'">
+                                say("It is too dark to see anything")
+                            </case>
+                            <case condition="this.state == 'opened'">
+                                say("The locker stands open, completely emptied of your uniform and cleats,
+                                with only your lunch card left behind.")
+                            </case>
+                            <case condition="default">
+                                    if this.state == 'opened':
+                                        set_room_state(current_room, 'view_locker_opened')
+                                    else:
+                                        set_room_state(current_room, 'view_locker_closed')
+
+                                    say("This... isn't your lock, right?", speaker="matheus", audio="voiceovers/lockerroom/isnt_your_lock.mp3")
+                                    say("You are absolutely bewildered. Why is this happening today, especially during such an important match? You need to be out there, but it seems that everything is hindering your appearance on the field. (try 'open locker')", audio="voiceovers/lockerroom/absolutely_bewildered.mp3")
+                            </case>
+                        </action>
+                        <action verb="open">
+                            <case condition="current_room.state == 'no_light'">
+                                say("It is too dark to do anything.")
+                            </case>
+                            <case condition="this.state == 'closed'">
+                                if current_room.state in ['view_locker_room', 'view_floor']:
+                                    set_room_state(current_room, 'view_locker_closed')
+                                guessed_code = yield user_input("Enter the combination: ")
+                                if "2839" in guessed_code:
+                                    say("The lock unlocks with a click.")
+                                    this.state = "opened"
+                                    set_room_state(current_room, "view_locker_opened")
+                                    play_sfx("sfx/lockerroom/open_locker.mp3")
+                                    get_obj("morse_guide").hide()
+
+                                    if not in_inventory('lunch_card'):
+                                        get_obj("lunch_card").show()
+                                        say("Only a lunch card is left behind on a shelf.")
+                                else:
+                                    say("The locker is locked tightly shut. There might be a clue on the ground.")
+                            </case>
+                            <case condition="default">
+                                say("The locker is already open!")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="current_room.state not in ['view_locker_closed', 'view_locker_opened']">
+                                say("The locker remains hidden from your view. Try 'examine locker'.")
+                            </case>
+                            <case condition="this.state == 'closed'">
+                                say("The locker remains shut.")
+                            </case>
+                            <case condition="this.state == 'opened'">
+                                say("The locker remains wide open.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+                <object id="floor_tiles" aliases="ground,floor tiles,tiles,floor">
+                    <actions>
+                        <action verb="examine">
+                            <case condition="current_room.state == 'no_light'">
+                                say("It is too dark to see anything.")
+                            </case>
+                            <case condition="default">
+                                set_room_state(current_room, "view_floor")
+                                get_obj('lunch_card').hide()
+                                say("You look down. What? Why on earth would there be wet paint on the floor? \nYou look closely, and realize that the painted tiles seems to be in some kind of pattern...", audio="voiceovers/lockerroom/whys_there_paint.mp3")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("The floor is slightly sticky and smells of fresh paint.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+                <object id="lunch_card" x="620" y="50" width="40">
+                    <actions>    
+                        <action verb="take">
+                            <case condition="in_inventory('lunch_card')">
+                                say("You already have the lunch card.")
+                            </case>
+                            <case condition="get_obj('locker').state != 'opened'">
+                                say("There is no lunch card in sight.")
+                            </case>
+                            <case
+                                condition="get_obj('locker').state == 'opened' and not in_inventory('lunch_card')">
+                                add_to_inventory(this)
+                                play_sfx("sfx/lockerroom/take_card.mp3")
+                                this.hide()
+                                say("You picked up the lunch card left in the locker.")
+                                say("A lunch card? I wonder where that could be used?", speaker="matheus")
+                            </case>
+                        </action>
+                        <action verb="examine">
+                            <case condition="default">
+                                say("A standard player lunch card. Try examining the vending machine in the cafeteria.")
+                            </case>
+                        </action>
+                        <action verb="use">
+                            <case condition="current_room.id == 'cafeteria'">
+                                get_obj('vending_machine').state = 'active'
+                                set_room_state(current_room, 'vending_view')
+                                get_obj('janitor').hide()
+                                card_item = next((x for x in inventory if x.id == 'lunch_card'), None)
+                                if card_item:
+                                    inventory.remove(card_item)
+                                say("You swipe your lunch card. The machine swallows the card, lights up, and activates. The digital display reads: 'Dispensing Blue Raspberry Prime. Try 'press button' to dispense.'")
+                            </case>
+                            <case condition="default">
+                                say("You can't use the lunch card here.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("It's a lunch card. Try using it on the vending machine in the cafeteria.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+                <object id="light" aliases="light,lights,light switch,lightswitch,switch" visible="false">
+                    <states>
+                        <state id="on" />
+                        <state id="off" default="true" />
+                    </states>
+                    <actions>
+                        <action verb="enable">
+                            <case condition="current_room.state not in ['view_locker_room', 'no_light']">
+                                say("You are too far away from the lightswitch to turn it on.")
+                            </case>
+                            <case condition="this.state == 'on'">
+                                say("The lights are already on.")
+                            </case>
+                            <case condition="default">
+                                this.state = "on"
+                                say("You turn the lights on, with a click.")
+                                set_room_state(current_room, "view_locker_room")
+                            </case>
+                        </action>
+                        <action verb="disable">
+                            <case condition="current_room.state != 'view_locker_room'">
+                                say("You are too far away from the lightswitch to turn it off.")
+                            </case>
+                            <case condition="this.state == 'off'">
+                                say("The lights are already off.")
+                            </case>
+                            <case condition="default">
+                                this.state = "off"
+                                set_room_state(current_room, "no_light")
+                                say("You turn the lights off, plunging the room into darkness.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="this.state == 'off'">
+                                say("The lights remain off.")
+                            </case>
+                            <case condition="this.state == 'on'">
+                                say("The lights remain on.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+            <states>
+                <state id="no_light" default="true">
+                    <image src="images/rooms/lockerroom/unlit_lockerroom.png" />
+                    <description text="The locker room is pitch black. You can't see your hand in front of your face, let alone your locker. However, you can barely make out a small lightswitch on the wall next to you. The ground feels wet, and a sharp odor, almost like fresh paint, cuts through the air." />
+                </state>
+                <state id="view_locker_room">
+                    <image src="images/rooms/lockerroom/view_lockerroom.png" />
+                    <description text="Fluorescent lights illuminate rows of metal lockers and wooden benches stretching across the room. You can see your locker at the back of the asile." />
+                </state>
+                <state id="view_locker_closed">
+                    <image src="images/rooms/lockerroom/locker_closed.png" />
+                    <description text="Strangely, your locker is tightly shut, sealed with a lock you don't recognize." voiceover="voiceovers/lockerroom/sealed_locker.mp3" />
+                </state>
+                <state id="view_locker_opened">
+                    <image src="images/rooms/lockerroom/locker_open.png" />
+                    <description text="The locker stands open, completely emptied of your uniform and cleats, with only your lunch card left behind." voiceover="voiceovers/lockerroom/Uniform_cleats.mp3" />
+                </state>
+                <state id="view_floor">
+                    <image src="images/rooms/lockerroom/view_floor.png" />
+                    <description text="The damp floor tiles beneath you are marked with strange, wet paint tracks." />
+                </state>
+            </states>
+            <exits>
+                <exit target="hallway">
+                    <case condition="in_inventory('lunch_card')">
+                        say("You head back out into the hallway.")
+                        switch_to_room("hallway")
+                    </case>
+                    <case condition="get_obj('locker').state == 'opened'">
+                        say("You can't leave yet! There's a lunch card left in the locker. Try 'take card'.", audio="voiceovers/lockerroom/cant_leave_lunch_card.mp3")
+                    </case>
+                    <case condition="default">
+                        say("You can't leave yet! You need to find a way to open your locker and get your player gear. Try 'examine locker'.", audio="voiceovers/lockerroom/you_cant_leave_yet_2.mp3")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+
+        <room id="hallway" aliases="hallway, hall, corridor" map_x="215" map_y="170">
+            <objects></objects>
+
+            <states>
+                <state id="security_off" default="true">
+                    <image src="images/rooms/hallway/hallway_dark.png" />
+                    <description text="The air is damp and heavy, and you feel as if something isn't quite right. Waking up late is very unlike you, and you start to wonder if there may be another reason for such a critical mistake. The doors around you are locked, except for the one at the end of the hallway, labeled 'storage room'." voiceover="voiceovers/hallway/critical_mistake.mp3" />
+                </state>
+                <state id="security_on">
+                    <image src="images/rooms/hallway/hallway_light.png" />
+                    <description text="The hallway is illuminated by overhead lights. The infirmary, security room, storage room, and locker room are all unlocked. The cafeteria requires a lunch card, and the trophy room requires a key." />
+                </state>
+            </states>
+
+            <exits>
+                <exit target="storageroom">
+                    <case condition="default">
+                        say("You open the door and enter the storage room.")
+                        switch_to_room("storageroom")
+                    </case>
+                </exit>
+                <exit target="lockerroom">
+                    <case condition="in_inventory('matheus')">
+                        say("You open the door and enter the locker room.")
+                        switch_to_room("lockerroom")
+                    </case>
+                    <case condition="current_room.state == 'security_on'">
+                        say("You're about to enter the locker room, when you hear someone sobbing from the infirmary. You better go check it out!")
+                    </case>
+                    <case condition="default">
+                        say("The locker room door is locked tight by the security system.")
+                    </case>
+                </exit>
+                <exit target="securityroom">
+                    <case condition="current_room.state == 'security_on'">
+                        say("You open the door and enter the security room.")
+                        switch_to_room("securityroom")
+                    </case>
+                    <case condition="default">
+                        say("The security room door is locked tight by the security system.")
+                    </case>
+                </exit>
+                <exit target="infirmary">
+                    <case condition="current_room.state == 'security_on'">
+                        switch_to_room("infirmary")
+                    </case>
+                    <case condition="default">
+                        say("The infirmary door is locked tight by the security system.")
+                    </case>
+                </exit>
+                <exit target="cafeteria">
+                    <case condition="current_room.state == 'security_on' and in_inventory('lunch_card')">
+                        say("You swipe your lunch card. The cafeteria door clicks and unlocks.")
+                        switch_to_room("cafeteria")
+                    </case>
+                    <case condition="current_room.state == 'security_on'">
+                        say("The cafeteria door is unlocked by security, but the electronic lock requires a lunch card key. Try 'exit cafeteria' once you have the lunch card.")
+                    </case>
+                    <case condition="default">
+                        say("The cafeteria door is locked tight by the security system.")
+                    </case>
+                </exit>
+                <exit target="trophyroom">
+                    <case condition="in_inventory('trophy_key')">
+                        say("You unlock the Trophy Room door with the gold key and step inside.")
+                        key_item = next((x for x in inventory if x.id == 'trophy_key'), None)
+                        if key_item:
+                            inventory.remove(key_item)
+                        switch_to_room("trophyroom")
+                        say("You're not as dimwitted as I thought... it seems you were able to crack all the riddles I left for you. It's too bad you won't be playing this match. Liverpool will prevail! Unbeknownst to you, I orchestrated this masterful feat. Your mishap this morning, and your uniform... all me! Now I'll take this trophy with me, and put it up in Liverpool's trophy room, where it belongs!", speaker="thief", audio="voiceovers/trophy/thief_monologue.mp3")
+                    </case>
+                    <case condition="default">
+                        say("The trophy room door is locked. It leads to the field stairs, but it's restricted.")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+
+        <room id="storageroom" aliases="storage room, storageroom, storage" map_x="95" map_y="217">
+            <objects>
+                <!-- Flashlight (collectible, illuminates technical room) -->
+                <object id="flashlight" visible="true" x="500" y="200" width="100">
+                    <actions>
+                        <action verb="examine">
+                            <case condition="default">
+                                say("A flashlight. The battery indicator shows 10%. It is turned on and cannot be turned off.", audio="voiceovers/technicalroom/flashlight_on_not_off.mp3")
+                            </case>
+                        </action>
+                        <action verb="take">
+                            <case condition="in_inventory('flashlight')">
+                                say("You already have the flashlight in your inventory.")
+                            </case>
+                            <case condition="default">
+                                add_to_inventory(this)
+                                this.hide()
+                                say("You pick up the flashlight. Its bright beam shines ahead.")
+                                say("You can now enter the technical room safely.")
+                                play_sfx("sfx/storageroom/pick_up_flashlight.mp3")
+                                set_room_state(current_room, "taken_flashlight")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="in_inventory('flashlight')">
+                                say("You already have the flashlight. Try 'exit technicalroom'.")
+                            </case>
+                            <case condition="default">
+                                say("It's a flashlight. Try 'take flashlight' to pick it up.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Cardboard Box (movable, conceals code 1878) -->
+                <object id="cardboard_box" aliases="box,cardboard,cardboard box" visible="true" x="10" y="130" width="240" height="200">
+                    <image src="images/rooms/storage room/cardboard.png" />
+                    <states>
+                        <state id="covering_code" default="true" />
+                        <state id="moved_aside" />
+                    </states>
+                    <actions>
+                        <action verb="examine">
+                            <case condition="this.state == 'covering_code'">
+                                say("A suspicious looking cardboard box sits in the left corner.", audio="voiceovers/storageroom/suspicious_cardboard_box.mp3")
+                            </case>
+                            <case condition="default">
+                                say("The cardboard box has been moved to the right. Behind where it sat, the numbers '1878' are scribbled on the wall.")
+                            </case>
+                        </action>
+                        <action verb="move">
+                            <case condition="this.state == 'moved_aside'">
+                                say("The cardboard box is already moved to the right.")
+                            </case>
+                            <case condition="default">
+                                this.state = 'moved_aside'
+                                this.x = 250
+                                this.y = 130
+                                say("You slide the cardboard box to the right. Underneath it, you discover a secret code written on the wall: '1878'!", audio="voiceovers/storageroom/1878.mp3")
+                                say("This number looks like it could belong to a security control panel or keypad.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="this.state == 'covering_code'">
+                                say("A suspicious looking cardboard box sits in the left corner.", audio="voiceovers/storageroom/suspicious_cardboard_box.mp3")
+                            </case>
+                            <case condition="default">
+                                say("The box is moved. Underneath it is the code '1878'. Try returning to the security room now.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+
+            <states>
+                <state id="default" default="true">
+                    <image src="images/rooms/storage room/storage_lit.png" />
+                    <description text="You are in the storage room. A suspicious cardboard box is resting on the floor to the left. A large industrial flashlight is lying on the ground in front of you." />
+                </state>
+                <state id="taken_flashlight">
+                    <image src="images/rooms/storage room/storage_lit.png" />
+                    <description text="You are in the storage room. A suspicious cardboard box is resting on the floor to the left." />
+                </state>
+            </states>
+
+            <exits>
+                <exit target="hallway">
+                    <case condition="default">
+                        say("You step back into the hallway.")
+                        switch_to_room("hallway")
+                    </case>
+                </exit>
+                <exit target="technicalroom">
+                    <case condition="in_inventory('flashlight')">
+                        say("Armed with the flashlight, you open the door and venture into the technical room.",audio="voiceovers/technicalroom/armed_with_flashlight.mp3")
+                        switch_to_room("technicalroom")
+                    </case>
+                    <case condition="default">
+                        say("The technical room beyond the door is pitch black. You can't see anything and it's too dangerous to enter without a light source! Try searching the storage room for a flashlight.")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+
+        <room id="technicalroom" aliases="technical room,technical,tech,technicalroom, tech room, generator room, generator" map_x="160" map_y="270">
+            <objects>
+                <!-- Blueprint on wall with instructions -->
+                <object id="technical_blueprint" aliases="blueprint,note,paper,message" visible="true" x="400" y="130" width="120" height="80">
+                    <image src="images/objects/blueprint.png" />
+                    <actions>
+                        <action verb="examine">
+                            <case condition="default">
+                                say("It is a blueprint showing the facility layout. A handwritten note is pinned to it.")
+                                say("Try 'read blueprint' to see the message details.")
+                            </case>
+                        </action>
+                        <action verb="display">
+                            <case condition="default">
+                                play_sfx("sfx/hotel/paper_rustle.mp3")
+                                say("You examine the blueprint closely:")
+                                say("'To restore the stadium lights, you must flip the master breaker switch. Look at the master breaker dial. It is surrounded by numbers 1 through 100, representing the minutes of a match. The switch is locked until you point the dial to the exact minute of the ultimate heartbreak: The moment the regular game ends, the whistle blows, and the clock stops moving forward, but the game keeps playing.'")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Try 'examine blueprint' or 'read blueprint'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Generator Dial (turns generator on) -->
+                <object id="generator_dial" aliases="dial,controls,switch,breaker switch,breaker,master breaker,breaker dial" visible="false">
+                    <actions>
+                        <action verb="examine">
+                            <case condition="current_room.state == 'generator_on'">
+                                say("The generator dial is set to 90. The machinery is humming with power!")
+                            </case>
+                            <case condition="default">
+                                say("The master breaker dial is set to 0. It is surrounded by numbers 1 through 100. Try 'turn dial'.")
+                            </case>
+                        </action>
+                        <action verb="turn">
+                            <case condition="current_room.state == 'generator_on'">
+                                say("The generator is already running at full power!")
+                            </case>
+                            <case condition="default">
+                                val = yield user_input("Enter the dial setting (1-100): ")
+                                play_sfx("sfx/technicalroom/turn_dial.mp3")
+                                if val.strip() == '90':
+                                    say("You rotate the dial to 90. The master breaker clicks loudly, and the generator hums to life, restoring electric power to the complex!")
+                                    set_room_state(current_room, 'generator_on')
+                                    play_sfx("sfx/technicalroom/generator_on.mp3")
+                                else:
+                                    say("You rotate the dial to " + val + ". Nothing happens. Try setting it to a different minute clue.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("It is the breaker dial. Try 'turn dial' to set the value.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+
+            <states>
+                <state id="generator_off" default="true">
+                    <image src="images/rooms/technical/generator_0.png" />
+                    <description text="Your flashlight illuminates a large generator, but it is currently turned off. You notice a dial on the control panel set to 0. A blueprint is pinned to the wall.  Try 'set dial' to change the dial's value." voiceover="voiceovers/technicalroom/large_generator.mp3" />
+                </state>
+                <state id="generator_on">
+                    <image src="images/rooms/technical/generator_90.png" />
+                    <description text="The generator is humming loudly, and lights flicker around the technical room. The control dial points to 90. Exit to the security room is now clear. Try 'exit to security room'." />
+                </state>
+            </states>
+
+            <exits>
+                <exit target="storageroom">
+                    <case condition="default">
+                        say("You return to the storage room.")
+                        switch_to_room("storageroom")
+                    </case>
+                </exit>
+                <exit target="securityroom">
+                    <case condition="default">
+                        say("You open the heavy door and step into the security room.")
+                        switch_to_room("securityroom")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+
+        <room id="securityroom" aliases="security room, securityroom, security, control room, monitors" map_x="280" map_y="270">
+            <objects>
+                <!-- Security Console / Keypad (requires code 1878) -->
+                <object id="security_keypad" aliases="keypad,console,computer,screen,monitors,monitor,code,passcode,password,security code,secret code" visible="false">
+                    <actions>
+                        <action verb="examine">
+                            <case condition="current_room.state == 'system_unlocked'">
+                                say("The security screens show a green 'System Unlocked' message. The lockouts are overridden.")
+                            </case>
+                            <case condition="default">
+                                say("The console monitors are blinking in low-power night-vision mode. A keypad displays: 'ENTER SECURITY CODE'.")
+                            </case>
+                        </action>
+                        <action verb="open">
+                            <case condition="get_room('technicalroom').state != 'generator_on'">
+                                say("The keypad is completely dead. There is no power! You must start the generator in the technical room first.")
+                            </case>
+                            <case condition="current_room.state == 'system_unlocked'">
+                                say("The security grid is already unlocked and fully active.")
+                            </case>
+                            <case condition="default">
+                                play_sfx("sfx/securityroom/enter_code.mp3")
+                                code = yield user_input("Enter the 4-digit passcode: ")
+                                if code.strip() == '1878':
+                                    set_room_state(get_room('hallway'), 'security_on')
+                                    say("The console screen flashes green: 'SYSTEM UNLOCKED - ALL LOCKS OVERRIDDEN'.")
+                                    play_sfx("voiceovers/security/system_unlocked.mp3")
+                                    play_sfx("sfx/securityroom/code_unlock.mp3")
+                                    set_room_state(current_room, 'system_unlocked')
+                                else:
+                                    play_sfx("voiceovers/security/access_denied.mp3")
+                                    say("The keypad flashes red: 'ACCESS DENIED'. You look closely at the security monitor showing the storage room... wait, the cardboard box seems to be missing in the security camera feed. Maybe you should try moving it aside in the storage room.")
+                                    say("Try 'unlock keypad' to try again, or go back to the storage room to search for clues.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("It's a security keypad. Try 'unlock keypad' or 'examine monitor'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+
+            <states>
+                <state id="system_locked" default="true">
+                    <image src="images/rooms/security/monitor_unlit.png" />
+                    <description text="You are in the security room. The console requires a passcode. Try 'unlock keypad' to override security locks." />
+                </state>
+                <state id="system_unlocked">
+                    <image src="images/rooms/security/monitor_llit.png" />
+                    <description text="You are in the security room. The monitors are brightly lit, showing that all doors in the hallway have been successfully unlocked. Try 'exit to hallway'." />
+                </state>
+            </states>
+
+            <exits>
+                <exit target="technicalroom">
+                    <case condition="default">
+                        say("You step back into the technical room.")
+                        switch_to_room("technicalroom")
+                    </case>
+                </exit>
+                <exit target="hallway">
+                    <case condition="current_room.state == 'system_unlocked'">
+                        say("You exit the security room back into the hallway.")
+                        say("As you step out, you hear faint sobbing coming from the nearby infirmary. It sounds like someone might be hurt.")
+                        switch_to_room("hallway")
+                        play_sfx("sfx/hallway/man_sobs.mp3")
+                    </case>
+                    <case condition="default">
+                        say("The security door is sealed by the system. You must unlock the security console first! Try 'unlock keypad'.")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+
+        <room id="infirmary" aliases="infirmary,med bay,medical room,sick bay,hospital" map_y="125" map_x="345">
+            <objects>
+                <!-- Light Switch (turns lights on) -->
+                <object id="infirmary_light_switch" aliases="light,switch,light switch,lightswitch" visible="false">
+                    <states>
+                        <state id="off" default="true" />
+                        <state id="on" />
+                    </states>
+                    <actions>
+                        <action verb="enable">
+                            <case condition="this.state == 'on'">
+                                say("The lights are already on.")
+                            </case>
+                            <case condition="default">
+                                this.state = 'on'
+                                say("You flip the switch. Fluorescent tubes hum to life, illuminating the room.")
+                                set_room_state(current_room, 'lights_on')
+                            </case>
+                        </action>
+                        <action verb="disable">
+                            <case condition="this.state == 'off'">
+                                say("The lights are already off.")
+                            </case>
+                            <case condition="default">
+                                this.state = 'off'
+                                say("You flip the switch, plunging the infirmary back into shadow.")
+                                set_room_state(current_room, 'lights_off')
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("It's a light switch. Try 'turn on switch'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Matheus -->
+                <object id="matheus" aliases="matheus,friend,matheus nunes" visible="false" x="400" y="95" width="75" height="120">
+                    <actions>
+                        <action verb="talk">
+                            <case condition="current_room.state == 'lights_off'">
+                                say("Who's there? It's pitch black in here! Please find a light switch! I hate the dark!", speaker="matheus", audio="voiceovers/infirmary/matheus_scared_of_dark.mp3")
+                            </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'infirmary'">
+                                say("Let's get out of here. The locker room is where we need to go next to get your gear!", speaker="matheus", audio="voiceovers/infirmary/matheus_out_of_here.mp3")
+                            </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'hallway' and in_inventory('trophy_key')">
+                                 say("We have the Trophy Room Key now! Let's unlock the Trophy Room and get your trophy back!", speaker="matheus")
+                             </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'hallway' and in_inventory('lunch_card')">
+                                say("Now that you've got the lunch card, we can unlock the cafeteria! Let's head there and look for your cleats.", speaker="matheus", audio="voiceovers/lockerroom/Matheus_to_cafe.mp3")
+                            </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'hallway'">
+                                say("This hallway is eerie. We need to go to the locker room first to get your gear!", speaker="matheus")
+                            </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'lockerroom'">
+                                say("My locker is number 14, but yours is the one we need. Do you remember the code? Check the floor tiles carefully!", speaker="matheus")
+                            </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'cafeteria' and in_inventory('janitor')">
+                                say("I'm glad we got the janitor to join us, but looking at this cafeteria makes me wish they served some actual food instead of just Raspberry Blue Prime!", speaker="matheus")
+                            </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'cafeteria'">
+                                say("Man, I'm starving, but we have a match to play! That janitor looks like he's about to pass out from thirst.", speaker="matheus")
+                            </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'janitorroom'">
+                                say("Look at that whiteboard. 'Substitution' is a classic football roster move. It must be the answer to the riddle!", speaker="matheus")
+                            </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'trophyroom'">
+                                say("That thief is blocking the stadium tunnel! We need the janitor's help to take him down. Let's wake him up!", speaker="matheus")
+                            </case>
+                            <case condition="in_inventory('matheus') and current_room.id == 'field'">
+                                say("We made it! Let's talk to the referee and get on the pitch! Let's win this match!", speaker="matheus")
+                            </case>
+                            <case condition="in_inventory('matheus')">
+                                say("I'm right behind you, my friend. Let's keep moving!", speaker="matheus")
+                            </case>
+                            <case condition="default">
+                                say("Thank goodness you found me! Someone locked me in this room from the outside! And to make matters worse, the lights went completely dead a second ago... I was absolutely terrified. I really hate the dark!", speaker="matheus")
+                                say("My heart is still racing. Please, can you help me get out of here? Let's stick together!", speaker="matheus")
+                                answer = yield user_input("Type 'rescue' to help him: ")
+                                if answer.strip().lower() in ['rescue', 'help', 'yes', 'pull', 'pop', 'ok', 'sure', 'recruit', 'join', 'save']:
+                                    this.state = 'rescued'
+                                    add_to_inventory(this)
+                                    say("You help Matheus off the bed.")
+                                    set_room_state(current_room, 'matheus_rescued')
+                                    say("Thanks a lot! I feel much safer now. Let's get out of here and head to the locker room to find your cleats!", speaker="matheus")
+                                    say("Matheus joins you. Try 'exit to hallway' to head back.")
+                                else:
+                                    say("Please, don't leave me here! Just rescue me!", speaker="matheus")
+                            </case>
+                        </action>
+                        <action verb="recruit">
+                            <case condition="current_room.state == 'lights_off'">
+                                say("Who's there? It's pitch black in here! Please find a light switch! I hate the dark!", speaker="matheus", audio="voiceovers/infirmary/matheus_scared_of_dark.mp3")
+                            </case>
+                            <case condition="in_inventory('matheus')">
+                                say("Matheus is already with you.")
+                            </case>
+                            <case condition="default">
+                                this.state = 'rescued'
+                                add_to_inventory(this)
+                                say("You help Matheus off the bed.")
+                                set_room_state(current_room, 'matheus_rescued')
+                                say("Thanks a lot! I feel much safer now. Let's get out of here and head to the locker room to find your cleats!", speaker="matheus")
+                                say("Matheus joins you. Try 'exit to hallway' to head back.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Matheus looks distressed. Try 'talk matheus'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+
+            <states>
+                <state id="lights_off" default="true">
+                    <image src="images/rooms/infirmary/infirmary_unlit_bed.png" />
+                    <description text="You enter the infirmary. It is pitch black. You can barely make out a light switch on the wall. (Try 'turn on switch')" voiceover="voiceovers/infirmary/infirmary_enter.mp3" />
+                </state>
+                <state id="lights_on">
+                    <image src="images/rooms/infirmary/infirmary_lit_bed.png" />
+                    <description text="The infirmary is fully lit. Your teammate Matheus Nunes is here, sitting on the bed looking terrified. Try 'talk matheus'." voiceover="voiceovers/infirmary/infirmary_is_fully_lit.mp3" />
+                </state>
+                <state id="matheus_rescued">
+                    <image src="images/rooms/infirmary/infirmary_lit_stand.png" />
+                    <description text="The infirmary is brightly lit. Matheus is standing next to his bed, looking relieved and ready to play. Try 'exit to hallway' to head back." />
+                </state>
+            </states>
+
+            <exits>
+                <exit target="hallway">
+                    <case condition="default">
+                        say("You step back into the hallway.")
+                        switch_to_room("hallway")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+
+        <room id="cafeteria" aliases="cafeteria,cafe,canteen,mess hall,lunch room,lunchroom" map_y="216" map_x="345">
+            <objects>
+                <!-- Vending Machine (requires lunch card swipe) -->
+                <object id="vending_machine" aliases="vending,machine,vending machine,dispenser,soda machine" visible="false">
+                    <states>
+                        <state id="inactive" default="true" />
+                        <state id="active" />
+                    </states>
+                    <actions>
+                        <action verb="examine">
+                            <case condition="this.state == 'active'">
+                                set_room_state(current_room, 'vending_view')
+                                get_obj('janitor').hide()
+                                say("The vending machine screen glows blue: 'Dispensing Blue Raspberry Prime. Press button.'")
+                            </case>
+                            <case condition="default">
+                                set_room_state(current_room, 'vending_view')
+                                get_obj('janitor').hide()
+                            </case>
+                        </action>
+                        <action verb="use">
+                            <case condition="in_inventory('lunch_card')">
+                                this.state = 'active'
+                                set_room_state(current_room, 'vending_view')
+                                get_obj('janitor').hide()
+                                card_item = next((x for x in inventory if x.id == 'lunch_card'), None)
+                                if card_item:
+                                    inventory.remove(card_item)
+                                say("You swipe your lunch card. The machine swallows the card, lights up, and activates. The digital display reads: 'Dispensing Blue Raspberry Prime. Try 'press button' to dispense.'")
+                            </case>
+                            <case condition="default">
+                                say("The vending machine display flashes: 'SWIPE CARD'. You don't have a lunch card. Check your locker in the locker room!")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Try 'examine vending machine'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Vending Button (dispenses drink when card swiped) -->
+                <object id="vending_button" aliases="vending button,machine button,dispenser button,button,red button,green button,select button" visible="false">
+                    <actions>
+                        <action verb="press">
+                            <case condition="get_obj('vending_machine').state == 'active'">
+                                get_obj('vending_machine').state = 'inactive'
+                                add_to_inventory(get_obj('blue_prime'))
+                                play_sfx("sfx/cafeteria/take_bottle.mp3")
+                                say("Clunk! A cool bottle of Blue Raspberry Prime drops into the dispenser tray.")
+                                say("You pick it up and add it to your inventory. The screen has gone dark. Try 'examine janitor' to go back to the cafeteria floor.")
+                            </case>
+                            <case condition="default">
+                                say("Nothing happens. The button is inactive. Try examining the vending machine.")
+                            </case>
+                        </action>
+                        <action verb="use">
+                            <case condition="get_obj('vending_machine').state == 'active'">
+                                get_obj('vending_machine').state = 'inactive'
+                                add_to_inventory(get_obj('blue_prime'))
+                                say("Clunk! A cool bottle of Blue Raspberry Prime drops into the dispenser tray.")
+                                say("You pick it up and add it to your inventory. The screen has gone dark. Try 'examine room' or 'examine janitor' to go back to the cafeteria floor, or 'talk janitor' to trade it.")
+                            </case>
+                            <case condition="default">
+                                say("Nothing happens. The button is inactive. Try examining the vending machine.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Try 'press button' to dispense the drink when the machine is active.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Janitor (buffs and gets recruited) -->
+                <object id="janitor" aliases="janitor,worker,man,cleaner,sweeper,buffed janitor" visible="true" x="200" y="95" width="200">
+                    <image src="images/objects/janitor.png" />
+                    <states>
+                        <state id="thirsty" default="true" />
+                        <state id="buffed" />
+                        <state id="recruited" />
+                    </states>
+                    <actions>
+                        <action verb="examine">
+                            <case condition="in_inventory('janitor')">
+                                set_room_state(current_room, 'janitor_recruited')
+                                say("The Super Buffed Janitor is now in your party, ready to take on the thief.")
+                            </case>
+                            <case condition="this.state == 'buffed'">
+                                set_room_state(current_room, 'janitor_buffed')
+                                this.show()
+                                say("The janitor has transformed! He is now a towering, muscular man standing proudly in the cafeteria. Try 'talk janitor'.")
+                            </case>
+                            <case condition="default">
+                                set_room_state(current_room, 'default')
+                                if this.state != 'recruited': this.show()
+                                say("The janitor is leaning on his mop, looking extremely tired and thirsty. Try 'talk janitor'.")
+                            </case>
+                        </action>
+                        <action verb="talk">
+                            <case condition="in_inventory('janitor') and current_room.id == 'field'">
+                                say("Congratulations, superstar! What a match! We did it! We won the league!", speaker="supper buffed")
+                            </case>
+                            <case condition="in_inventory('janitor') and in_inventory('trophy_key')">
+                                say("I'm right behind you! Let's head straight to the Trophy Room and kick that thief out!", speaker="supper buffed")
+                            </case>
+                            <case condition="in_inventory('janitor')">
+                                say("I'm right behind you! Let's get the key from my closet and head to the Trophy Room!", speaker="supper buffed")
+                            </case>
+                            <case condition="this.state == 'buffed'">
+                                say("I feel incredible! That Blue Raspberry Prime is pure magic! Let's go teach that thief a lesson!", speaker="supper buffed", audio="voiceovers/cafeteria/janitor_powered_up.mp3")
+                                say("Would you like me to join you?", speaker="supper buffed")
+                                answer = yield user_input("Type 'recruit' to have him join you: ")
+                                if answer.strip().lower() in ['recruit', 'join', 'yes', 'ok', 'sure', 'help', 'rescue']:
+                                    this.state = 'recruited'
+                                    add_to_inventory(this)
+                                    this.hide()
+                                    set_room_state(current_room, 'janitor_recruited', False)
+                                    say("The Super Buffed Janitor joins your party! He can help you with heavy lifting and security doors.")
+                                    if in_inventory('trophy_key'):
+                                        say("Let's head straight to the Trophy Room and deal with that thief! Try 'exit to hallway'.", speaker="supper buffed")
+                                    else:
+                                        say("Let's head to my closet (janitorroom) first to grab the key. Try 'exit janitor room'.", speaker="supper buffed")
+                                else:
+                                    say("Don't leave me hanging! Let's go crush that robber!", speaker="supper buffed", audio="voiceovers/cafeteria/dont_leave_me_hanging.mp3")
+                            </case>
+                            <case condition="in_inventory('blue_prime')">
+                                this.state = 'buffed'
+                                this.image_src = 'images/objects/janitor_buff.png'
+                                this.show()
+                                set_room_state(current_room, 'janitor_buffed', False)
+                                blue_bottle = next((x for x in inventory if x.id == 'blue_prime'), None)
+                                if blue_bottle:
+                                    inventory.remove(blue_bottle)
+                                say("You hand the ice-cold Blue Raspberry Prime to the janitor.")
+                                say("Now that's what I need!", speaker="janitor", audio="voiceovers/cafeteria/janitor_thats_what_i_need.mp3")
+                                say("Suddenly, the janitor begins to swell! His muscles expand, his posture straightens, and his shirt tears at the seams! He has transformed into the Super Buffed Janitor!", audio="voiceovers/cafeteria/suddenly_janitor_swells.mp3")
+                                play_sfx("sfx/cafeteria/hulk_man.mp3")
+                                say("I feel incredible! That Blue Raspberry Prime is pure magic! Let's go teach that thief a lesson!", speaker="supper buffed", audio="voiceovers/cafeteria/janitor_powered_up.mp3")
+                                say("Would you like me to join you?", speaker="supper buffed")
+                                answer = yield user_input("Type 'recruit' to have him join you: ")
+                                if answer.strip().lower() in ['recruit', 'join', 'yes', 'ok', 'sure', 'help', 'rescue']:
+                                    this.state = 'recruited'
+                                    add_to_inventory(this)
+                                    this.hide()
+                                    set_room_state(current_room, 'janitor_recruited', False)
+                                    say("The Super Buffed Janitor joins your party! He can help you with heavy lifting and security doors.")
+                                    if in_inventory('trophy_key'):
+                                        say("Let's head straight to the Trophy Room and deal with that thief!.", speaker="supper buffed")
+                                    else:
+                                        say("The key you're looking for is hidden in my closet. If you hurry, you might still make it to the game on time.", speaker="supper buffed",audio="voiceovers/cafeteria/key_hidden_in_closet.mp3")
+                                else:
+                                    say("Don't leave me hanging! Let's go crush that robber!", speaker="supper buffed", audio="voiceovers/cafeteria/dont_leave_me_hanging.mp3")
+                            </case>
+                            <case condition="default">
+                                say("I've got the keys that lead out to the field. But I'm not giving them away for free. I've been craving a nice blue raspberry Prime all day.", speaker="janitor", audio="voiceovers/cafeteria/janitor_before_prime.mp3")
+                                say("Try 'give blue prime to janitor' if you have one.")
+                            </case>
+                        </action>
+                        <action verb="use">
+                            <case condition="in_inventory('janitor')">
+                                say("The janitor is already in your party.")
+                            </case>
+                            <case condition="this.state == 'buffed'">
+                                say("The janitor is already buffed and waiting to join you.")
+                            </case>
+                            <case condition="in_inventory('blue_prime')">
+                                this.state = 'buffed'
+                                this.image_src = 'images/objects/janitor_buff.png'
+                                set_room_state(current_room, 'janitor_buffed', False)
+                                blue_bottle = next((x for x in inventory if x.id == 'blue_prime'), None)
+                                if blue_bottle:
+                                    inventory.remove(blue_bottle)
+                                say("You hand the ice-cold Blue Raspberry Prime to the janitor.")
+                                say("Oh yes! This is the good stuff!", speaker="janitor", audio="voiceovers/cafeteria/yes_this_is_stuff.mp3")
+                                say("Suddenly, the janitor begins to swell! His muscles expand, his posture straightens, and his shirt tears at the seams! He has transformed into the Super Buffed Janitor!", audio="voiceovers/cafeteria/suddenly_janitor_swells.mp3")
+                                say("I feel incredible! That Blue Raspberry Prime is pure magic! Let's go teach that thief a lesson!", speaker="supper buffed", audio="voiceovers/cafeteria/janitor_powered_up.mp3")
+                                say("Would you like me to join you?", speaker="supper buffed")
+                                answer = yield user_input("Type 'recruit' to have him join you: ")
+                                if answer.strip().lower() in ['recruit', 'join', 'yes', 'ok', 'sure', 'help', 'rescue']:
+                                    this.state = 'recruited'
+                                    add_to_inventory(this)
+                                    this.hide()
+                                    set_room_state(current_room, 'janitor_recruited', False)
+                                    say("The Super Buffed Janitor joins your party! He can help you with heavy lifting and security doors.")
+                                    if in_inventory('trophy_key'):
+                                        say("Let's head straight to the Trophy Room and deal with that thief! Try 'exit to hallway'.", speaker="supper buffed", audio="voiceovers/cafeteria/janitor_head_to_trophy.mp3")
+                                    else:
+                                        say("Let's head to my closet (janitorroom) first to grab the key. Try 'exit janitorroom'.", speaker="supper buffed")
+                                else:
+                                    say("Don't leave me hanging! Let's go crush that robber!", speaker="supper buffed")
+                            </case>
+                            <case condition="default">
+                                say("You don't have anything the janitor wants. Try examining the vending machine.")
+                            </case>
+                        </action>
+                        <action verb="recruit">
+                            <case condition="this.state == 'buffed'">
+                                this.state = 'recruited'
+                                add_to_inventory(this)
+                                this.hide()
+                                set_room_state(current_room, 'janitor_recruited', False)
+                                say("The Super Buffed Janitor joins your party! He can help you with heavy lifting and security doors.")
+                                if in_inventory('trophy_key'):
+                                    say("Let's head straight to the Trophy Room and deal with that thief! Try 'exit to hallway'.", speaker="supper buffed")
+                                else:
+                                    say("Let's head to my closet (janitorroom) first to grab the key. Try 'exit janitorroom'.", speaker="supper buffed")
+                            </case>
+                            <case condition="this.state == 'thirsty'">
+                                say("The janitor is too exhausted to join you. He needs some energy first!")
+                            </case>
+                            <case condition="default">
+                                say("The janitor is already in your party.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Try 'talk janitor' or 'give blue prime to janitor'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Local Blue Prime Object (invisible) -->
+                <object id="blue_prime" visible="false">
+                    <actions>
+                        <action verb="use">
+                            <case condition="current_room.id == 'cafeteria' and get_obj('janitor').state == 'thirsty' and in_inventory('blue_prime')">
+                                jan = get_obj('janitor')
+                                jan.state = 'buffed'
+                                jan.image_src = 'images/objects/janitor_buff.png'
+                                jan.show()
+                                set_room_state(current_room, 'janitor_buffed', False)
+                                blue_bottle = next((x for x in inventory if x.id == 'blue_prime'), None)
+                                if blue_bottle:
+                                    inventory.remove(blue_bottle)
+                                say("You hand the ice-cold Blue Raspberry Prime to the janitor.")
+                                say("Oh yes! This is the good stuff! He drinks it down...", speaker="janitor")
+                                say("Suddenly, the janitor begins to swell! His muscles expand, his posture straightens, and his shirt tears at the seams! He has transformed into the Super Buffed Janitor!")
+                                say("I feel incredible! That Blue Raspberry Prime is pure magic! Let's go teach that thief a lesson!", speaker="supper buffed", audio="voiceovers/cafeteria/janitor_powered_up.mp3")
+                                say("Would you like me to join you?", speaker="supper buffed")
+                                answer = yield user_input("Type 'recruit' to have him join you: ")
+                                if answer.strip().lower() in ['recruit', 'join', 'yes', 'ok', 'sure', 'help', 'rescue']:
+                                    jan.state = 'recruited'
+                                    add_to_inventory(jan)
+                                    jan.hide()
+                                    set_room_state(current_room, 'janitor_recruited', False)
+                                    say("The Super Buffed Janitor joins your party! He can help you with heavy lifting and security doors.")
+                                    if in_inventory('trophy_key'):
+                                        say("Let's head straight to the Trophy Room and deal with that thief! Try 'exit to hallway'.", speaker="supper buffed")
+                                    else:
+                                        say("Let's head to my closet (janitorroom) first to grab the key. Try 'exit janitorroom'.", speaker="supper buffed")
+                                else:
+                                    say("Don't leave me hanging! Let's go crush that robber!", speaker="supper buffed")
+                            </case>
+                            <case condition="default">
+                                say("You can't use the Blue Prime here.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("It's a bottle of Raspberry Blue Prime. Try using it on the janitor.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Cafeteria Room overall (reset view to default with examine room) -->
+                <object id="cafeteria_room" aliases="room,cafeteria,tables,area,view janitor,view cafeteria,cafeteria view,janitor view" visible="false">
+                    <actions>
+                        <action verb="examine">
+                            <case condition="get_obj('janitor').state == 'recruited' or in_inventory('janitor')">
+                                set_room_state(current_room, 'janitor_recruited')
+                            </case>
+                            <case condition="get_obj('janitor').state == 'buffed'">
+                                set_room_state(current_room, 'janitor_buffed')
+                                get_obj("janitor").show()
+                            </case>
+                            <case condition="default">
+                                set_room_state(current_room, 'default')
+                                if get_obj('janitor').state != 'recruited': get_obj('janitor').show()
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Try 'examine room'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+
+            <states>
+                <state id="default" default="true">
+                    <image src="images/rooms/cafeteria/cafeteria.png" />
+                    <description text="You are in the cafeteria. Row of tables fill the room. An exhausted janitor stands right in front of you, blocking your way and mopping his mop. A vending machine stands in the corner. Try 'talk janitor'." />
+                </state>
+                <state id="vending_view">
+                    <image src="images/rooms/cafeteria/cafeteria_vending.png" />
+                    <description text="You are looking at the vending machine. A swipe slot is ready for your card, and a dispensing button sits below it. Try 'use vending machine'." />
+                </state>
+                <state id="janitor_buffed">
+                    <image src="images/rooms/cafeteria/cafeteria.png" />
+                    <description text="You are in the cafeteria. Row of tables fill the room. A towering, muscular janitor stands proudly in the center. A vending machine stands in the corner. Try 'talk janitor'." />
+                </state>
+                <state id="janitor_recruited">
+                    <image src="images/rooms/cafeteria/cafeteria.png" />
+                    <description text="You are in the cafeteria. Row of tables fill the room. A vending machine stands in the corner. The janitor has joined your party." />
+                </state>
+            </states>
+
+            <exits>
+                <exit target="hallway">
+                    <case condition="in_inventory('trophy_key')">
+                        say("You step back into the hallway, key in pocket.")
+                        switch_to_room("hallway")
+                    </case>
+                    <case condition="default">
+                        say("Hey, you forgot to get the trophy key from the janitor's closet!", speaker="matheus")
+                    </case>
+                </exit>
+                <exit target="janitorroom">
+                    <case condition="get_obj('janitor').state in ['buffed', 'recruited'] or in_inventory('janitor')">
+                        say("You open the door and step into the janitor's closet.")
+                        switch_to_room("janitorroom")
+                    </case>
+                    <case condition="default">
+                        say("Whoa there! Pushing past me into my closet? No way! Get me that drink first!", speaker="janitor")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+
+        <room id="janitorroom" aliases="janitor room,janitor closet,janitorroom,closet,janitors closet" map_x="370" map_y="255">
+            <objects>
+                <!-- Whiteboard Riddle -->
+                <object id="whiteboard" aliases="board,whiteboard" visible="false">
+                    <states>
+                        <state id="unsolved" default="true" />
+                        <state id="solved" />
+                    </states>
+                    <actions>
+                        <action verb="examine">
+                            <case condition="this.state == 'solved'">
+                                say("The whiteboard shows the riddle: 'What is this roster move called?'. Underneath, 'SUBSTITUTION' is written in green marker.")
+                            </case>
+                            <case condition="default">
+                                say("A large whiteboard is hanging on the wall with a riddle written on it.")
+                                say("'The midfielder is completely out of gas and can't run anymore.'")
+                                say("'The coach looks at the bench, grabs a fresh player, and hands a numbered card to the referee to swap them out.'")
+                                say("'What is this roster move called?'")
+                                guessed_answer = yield user_input("Enter your answer: ")
+                                if guessed_answer.strip().lower() in ['substitution', 'substitute', 'sub']:
+                                    this.state = 'solved'
+                                    get_obj('trophy_key').show()
+                                    say("Correct! A hidden wall compartment slides open, revealing the Trophy Room Key on the shelf!")
+                                    say("Try 'take key' to collect it.")
+                                else:
+                                    say("Incorrect. The whiteboard remains silent. Think of a common soccer roster change.")
+                                    say("Try 'examine whiteboard' to try again.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("It's a whiteboard. Try 'examine whiteboard'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Trophy Key (initially hidden) -->
+                <object id="trophy_key" visible="false" x="700" y="150" width="30" height="30">
+                    <actions>
+                        <action verb="examine">
+                            <case condition="this.visible">
+                                say("A shiny gold key sitting on a shelf. It has a tag labeled: 'Trophy Room'.")
+                            </case>
+                            <case condition="default">
+                                say("You don't see any key here.")
+                            </case>
+                        </action>
+                        <action verb="take">
+                            <case condition="not this.visible">
+                                say("You don't see any key here.")
+                            </case>
+                            <case condition="in_inventory('trophy_key')">
+                                say("You already have the trophy key.")
+                            </case>
+                            <case condition="default">
+                                add_to_inventory(this)
+                                this.hide()
+                                say("You pick up the Trophy Room key!")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Try 'take key'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+
+            <states>
+                <state id="default" default="true">
+                    <image src="images/rooms/janitor/janitor_closet.png" />
+                    <description text="You are in the janitor's closet. It contains cleaning supplies, a whiteboard with a riddle, and a key on the shelf. Try 'examine whiteboard'." />
+                </state>
+            </states>
+
+            <exits>
+                <exit target="cafeteria">
+                    <case condition="default">
+                        say("You step back into the cafeteria.")
+                        switch_to_room("cafeteria")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+
+        <room id="trophyroom" aliases="trophy room, trophyroom, trophies" map_x="95" map_y="135" ambience="sfx/trophy/boss_fight.mp3">
+            <objects>
+                <!-- Thief (holds trophy) -->
+                <object id="thief" aliases="thief,robber,thief man,man" visible="true" x="700" y="95" width="80" height="120">
+                    <image src="images/objects/thief.png" />
+                    <states>
+                        <state id="blocking" default="true" />
+                        <state id="beaten" />
+                    </states>
+                    <actions>
+                        <action verb="examine">
+                            <case condition="this.state == 'beaten'">
+                                say("The thief is out cold on the floor, groaning in pain. The golden trophy is safe on its pedestal.")
+                            </case>
+                            <case condition="default">
+                                say("An evil thief blocks the tunnel to the stadium, clutching your team's Golden Trophy!")
+                            </case>
+                        </action>
+                        <action verb="talk">
+                            <case condition="this.state == 'beaten'">
+                                say("He groans in pain on the floor.")
+                            </case>
+                            <case condition="default">
+                                say("You're not as dimwitted as I thought... it seems you were able to crack all the riddles I left for you. It's too bad you won't be playing this match. Liverpool will prevail! Unbeknownst to you, I orchestrated this masterful feat. Your mishap this morning, and your uniform…all me! Now I'll take this trophy with me, and put it up in Liverpool's trophy room, where it belongs!", speaker="thief", audio="voiceovers/trophy/thief_monologue.mp3")
+                                say("Try *talk to janitor* to ask the janitor for help")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="this.state == 'beaten'">
+                                say("The thief is defeated.")
+                            </case>
+                            <case condition="default">
+                                say("The thief is too strong for you to fight alone. Try talking to the janitor for help.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Janitor (in corner, stands ready, gets commanded to fight) -->
+                <object id="janitor_helper" aliases="janitor,helper,buffed janitor,fighting janitor" visible="true" x="200" y="95" width="75" height="120">
+                    <image src="images/objects/janitor_buff.png" />
+                    <states>
+                        <state id="ready" default="true" />
+                        <state id="buffed" />
+                    </states>
+                    <actions>
+                        <action verb="examine">
+                            <case condition="this.state == 'buffed'">
+                                say("The janitor is standing proudly next to the injured thief.")
+                            </case>
+                            <case condition="default">
+                                say("The janitor is standing ready, his muscles bulging with prime power. He's waiting for your command to fight the thief.")
+                            </case>
+                        </action>
+                        <action verb="talk">
+                            <case condition="this.state == 'buffed'">
+                                say("Go ahead and leave for the field to win the match!", speaker="supper buffed")
+                            </case>
+                            <case condition="default">
+                                this.state = 'buffed'
+                                get_obj('thief').state = 'beaten'
+                                get_obj('thief').image_src = 'images/objects/thief_injury.png'
+                                say("You tell the janitor: 'Get him!'")
+                                play_sfx("sfx/trophy/punch.mp3")
+                                say("Try 'exit field' to head to the pitch.")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("The janitor is standing ready. Try 'talk janitor'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+
+                <!-- Golden Trophy (shows once thief is beaten, but cannot be taken) -->
+                <object id="golden_trophy" aliases="trophy,golden trophy,gold trophy" visible="false" x="700" y="200" width="40" height="55">
+                    <actions>
+                        <action verb="examine">
+                            <case condition="default">
+                                say("The beautiful Golden Trophy. It is safe and secure on its pedestal.")
+                            </case>
+                        </action>
+                        <action verb="take">
+                            <case condition="default">
+                                say("The trophy is safe here. You don't need to carry it; you just have to protect it. Go to the field to play!")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("The trophy is safe. Try 'exit field'.")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+
+            <states>
+                <state id="default" default="true">
+                    <image src="images/rooms/trophy/trophy.png" />
+                    <description text="You are in the trophy room. Gold trophies fill the cases. An evil thief blocks the stadium exit, holding the golden trophy. The janitor stands ready in the corner. Try 'talk to thief'." />
+                </state>
+            </states>
+
+            <exits>
+                <exit target="hallway">
+                    <case condition="default">
+                        say("You step back into the hallway.")
+                        switch_to_room("hallway")
+                    </case>
+                </exit>
+                <exit target="field">
+                    <case condition="get_obj('thief').state == 'beaten'">
+                        say("With the thief defeated and the trophy protected, you rush down the tunnel and exit onto the stadium field!")
+                        switch_to_room("field")
+                    </case>
+                    <case condition="default">
+                        say("Stop right there! You'll never make it to the pitch! The trophy is mine!", speaker="thief")
+                        say("The thief blocks your path to the field. You need to protect the trophy! Try 'talk janitor'.")
+                    </case>
+                </exit>
+            </exits>
+        </room>
+
+        <room id="field" aliases="field, pitch, stadium, soccer field, ground" map_x="95" map_y="90" ambience="sfx/field-ending/crowd_cheering.mp3">
+            <objects>
+                <!-- Referee (final interactable) -->
+                <object id="referee" aliases="ref,referee" visible="false">
+                    <actions>
+                        <action verb="talk">
+                            <case condition="default">
+                                say("'Just in time, superstar! We've been waiting for you!'", speaker="referee", audio="voiceovers/field/referee_superstar.mp3")
+                                say("You've finally made it! The referee blows the whistle, signaling the start of the game. It's time to finish what you came here for!")
+                                say("CONGRATULATIONS! YOU HAVE COMPLETED THE ADVENTURE!", audio="voiceovers/field/game-finish.mp3")
+                            </case>
+                        </action>
+                        <action verb="invalid">
+                            <case condition="default">
+                                say("Try 'talk referee' or 'wave to audience'!")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+                <object id="audience" aliases="crowd,fans,audience">
+                    <actions>
+                        <action verb="invalid">
+                            <case>
+                                say("The audience starts cheering for you!")
+                                play_sfx("sfx/field-ending/singing_security.mp3")
+                            </case>
+                        </action>
+                    </actions>
+                </object>
+            </objects>
+
+            <states>
+                <state id="default" default="true">
+                    <image src="images/rooms/stadium/stadium.png" />
+                    <description text="You push open the final door and step onto the field. The bright stadium lights shine down as the crowd erupts into cheers. Your teammates stare in surprise and relief when they see you carrying the recovered trophy. After everything you've been through, the power outage, the mysterious clues, and the chase through the stadium, you're glad to see them. (Try 'talk to referee')" voiceover="voiceovers/field/push_open_final_door.mp3" />
+                </state>
+            </states>
+
+            <exits></exits>
+        </room>
+    </rooms>
+</game>
