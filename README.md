@@ -22,6 +22,6 @@ This project is seperated into several sub-components.
 This project was built as a team collaboration. To respect the privacy of the other team members, their names will not be listed here, but their contributions are as follows:
 - **Narrative and Visual Design** (2 members): Built the storyline, wrote the room descriptions, designed the puzzles, managed images.
 - **Audio Engineering** (1 member): Sourced sound effects and managed voiceover recordings. The voiceover files have been deleted but their references can be found in the XML file.
-- **Programmer** (candym0n): Designed and developed the game-engine and its sub-components and integrated the media assets and storyline into a complete, interactive experience
+- **Programmer** (jaydenbascio): Designed and developed the game-engine and its sub-components and integrated the media assets and storyline into a complete, interactive experience
 
 
